@@ -18,6 +18,7 @@
 - fastfetch
 - difftastic
 - lazygit
+- mdd
 
 ## Python
 

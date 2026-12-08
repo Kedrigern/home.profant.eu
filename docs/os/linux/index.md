@@ -7,7 +7,7 @@ tags:
 
 `ls` → `eza`, `mv`, `cp`, `mkdir`, `tree`, `grep`
 
-`cat` → `bat` , `tldr` 
+`cat` → `bat` , `mdd`, `tldr` 
 
 `find`, `fd`, `column`
 
